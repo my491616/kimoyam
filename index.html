@@ -550,6 +550,13 @@ footer {
   .hero-left::before { display:none; }
   .about-img-col, .why-img-col { min-height:280px; }
 }
+
+/* Mobile: keep name and title on one line */
+@media (max-width: 600px) {
+  .hero-name-row { flex-wrap: nowrap; gap: 0.65rem; }
+  .hero-name { font-size: clamp(1rem, 7vw, 1.5rem); letter-spacing: 0.1em; white-space: nowrap; }
+  .hero-name-title { font-size: clamp(0.62rem, 3.2vw, 0.78rem); letter-spacing: 0.06em; padding-left: 0.65rem; white-space: nowrap; }
+}
 </style>
 </head>
 <body>
