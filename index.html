@@ -559,6 +559,13 @@ footer {
   .hero-name-title { font-size: min(12.5px, 3.2vw); letter-spacing: 0.06em; padding-left: 10px; white-space: nowrap; }
 }
 
+@media (max-width: 600px) {
+  .about-text-col { padding: 2.5rem 24px; }
+  .about-main-title { font-size: min(36px, 9.5vw); white-space: nowrap; letter-spacing: 0.02em; }
+  .about-tags { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .about-tag { text-align: center; font-size: min(15px, 4vw); letter-spacing: 0.12em; padding: 0.7rem 0.3rem; white-space: nowrap; box-sizing: border-box; }
+}
+
 /* Instagram contact */
 .contact-grid { grid-template-columns: repeat(4, 1fr); max-width: 1040px; }
 @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
@@ -685,7 +692,7 @@ footer {
   </div>
   <div class="about-text-col">
     <div class="sec-eyebrow">關於林鶴洋老師</div>
-    <h2 class="sec-title">看屋・看局・看運<br><span class="sec-gold">一次到位</span></h2>
+    <h2 class="sec-title about-main-title">看屋・看局・看運<br><span class="sec-gold">一次到位</span></h2>
     <div class="about-quote">
       <p class="about-quote-text">「地產是有形的財富載體，風水是無形的能量場域。兩者整合，才是真正的資產佈局。」</p>
     </div>
